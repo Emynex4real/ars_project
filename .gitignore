@@ -1,6 +1,43 @@
-*.pkl
-*.pyc
+# Data files
+*.csv
+*.xlsx
+data/
+
+# Notebooks
+notebooks/
+.ipynb_checkpoints/
+
+# Old model versions (keep only final)
+src/admission_model.pkl
+src/admission_model_v2.pkl
+src/feature_cols.pkl
+src/feature_cols_v2.pkl
+
+# Python cache
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environment
+venv/
+env/
 .env
-*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
 .DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated PDFs
+*.pdf
