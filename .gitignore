@@ -41,3 +41,18 @@ Thumbs.db
 
 # Generated PDFs
 *.pdf
+
+# Virtual environment
+venv/
+.venv/
+.env
+
+# ML models (large)
+*.pkl
+*.h5
+*.joblib
+
+# Data files (large)
+*.csv
+*.xlsx
+data/
