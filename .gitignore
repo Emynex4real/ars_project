@@ -1,58 +1,29 @@
-# Data files
-*.csv
-*.xlsx
-data/
-
-# Notebooks
-notebooks/
-.ipynb_checkpoints/
-
-# Old model versions (keep only final)
-src/admission_model.pkl
-src/admission_model_v2.pkl
-src/feature_cols.pkl
-src/feature_cols_v2.pkl
-
-# Python cache
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-*.so
-
-# Virtual environment
-venv/
 env/
-.env
+venv/
+.venv/
 
-# IDE files
+# Data files (optional - keep only essential ones)
+data/nigerian_admissions_dataset_2022_2025_final.csv
+data/clean_admissions_data.csv
+data/saved_sessions.json
+data/student_interactions.csv
+
+# Notebooks (not needed for deployment)
+notebooks/
+
+# IDE
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
 
 # Logs
 *.log
-
-# Generated PDFs
-*.pdf
-
-# Virtual environment
-venv/
-.venv/
-.env
-
-# ML models (large)
-*.pkl
-*.h5
-*.joblib
-
-# Data files (large)
-*.csv
-*.xlsx
-data/
