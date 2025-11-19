@@ -1,0 +1,71 @@
+{
+  "test_session_123": {
+    "session_id": "test_session_123",
+    "timestamp": "2025-11-05T18:57:15.550220",
+    "student_data": {
+      "name": "Test Student",
+      "gender": "Female",
+      "age": 18,
+      "state": "Lagos",
+      "preferred_course": "Computer Science",
+      "jamb_score": 280,
+      "jamb_subjects": [
+        "English Language",
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "olevel_grades": {
+        "English Language": "B2",
+        "Mathematics": "A1",
+        "Physics": "B3",
+        "Chemistry": "C4",
+        "Biology": "C5"
+      },
+      "learning_style": "Visual",
+      "study_niche": "Practical",
+      "career_interest": "Engineering & Technology",
+      "financial_status": "Middle Income",
+      "extracurricular": [
+        "Programming",
+        "Science Club"
+      ],
+      "work_experience": "None",
+      "special_needs": "None"
+    },
+    "expires": "2025-12-05T18:57:15.550220"
+  },
+  "c1202181-70e4-4008-af62-7e1cfbbde798": {
+    "session_id": "c1202181-70e4-4008-af62-7e1cfbbde798",
+    "timestamp": "2025-11-05T19:02:26.199764",
+    "student_data": {
+      "name": "Michael Balogun",
+      "gender": "Male",
+      "age": 18,
+      "state": "Lagos",
+      "preferred_course": "Accounting",
+      "jamb_score": 290,
+      "jamb_subjects": [
+        "English Language",
+        "Mathematics",
+        "Economics",
+        "Government"
+      ],
+      "olevel_grades": {
+        "English Language": "B2",
+        "Mathematics": "B2",
+        "Government": "B2",
+        "Economics": "B3",
+        "Geography": "C4"
+      },
+      "learning_style": "Visual",
+      "study_niche": "Practical",
+      "career_interest": "Healthcare & Medicine",
+      "financial_status": "Middle Income",
+      "extracurricular": [],
+      "work_experience": "None",
+      "special_needs": "None"
+    },
+    "expires": "2025-12-05T19:02:26.199764"
+  }
+}

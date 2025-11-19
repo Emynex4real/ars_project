@@ -1,0 +1,164 @@
+# Grouped Explainability Report
+
+## Group: Engineering
+- Sample 0 | Course: `Computer Science` | Eligible: `False` | Prob: `0.9498020584527049`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_score (gain=683.5, split=100)
+    - mathematics_grade (gain=277.0, split=45)
+    - physics_grade (gain=231.3, split=45)
+    - english_language_grade (gain=205.6, split=41)
+    - olevel_credits (gain=197.6, split=32)
+- Sample 10 | Course: `Electrical Engineering` | Eligible: `False` | Prob: `0.2295143714662454`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_score (gain=683.5, split=100)
+    - mathematics_grade (gain=277.0, split=45)
+    - physics_grade (gain=231.3, split=45)
+    - english_language_grade (gain=205.6, split=41)
+    - olevel_credits (gain=197.6, split=32)
+- Sample 21 | Course: `Computer Science` | Eligible: `False` | Prob: `0.5681999581597863`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_score (gain=683.5, split=100)
+    - mathematics_grade (gain=277.0, split=45)
+    - physics_grade (gain=231.3, split=45)
+    - english_language_grade (gain=205.6, split=41)
+    - olevel_credits (gain=197.6, split=32)
+
+## Group: Commercial & Others
+- Sample 1 | Course: `Architecture` | Eligible: `False` | Prob: `0.023547472262432752`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Economics (gain=15409.6, split=42)
+    - utme_has_Government (gain=8810.4, split=42)
+    - utme_score (gain=807.2, split=182)
+    - accounting_grade (gain=492.2, split=109)
+    - commerce_grade (gain=428.8, split=89)
+- Sample 2 | Course: `Civil Engineering` | Eligible: `False` | Prob: `0.023547472262432752`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Economics (gain=15409.6, split=42)
+    - utme_has_Government (gain=8810.4, split=42)
+    - utme_score (gain=807.2, split=182)
+    - accounting_grade (gain=492.2, split=109)
+    - commerce_grade (gain=428.8, split=89)
+- Sample 3 | Course: `Agricultural Economics` | Eligible: `False` | Prob: `0.023547472262432752`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Economics (gain=15409.6, split=42)
+    - utme_has_Government (gain=8810.4, split=42)
+    - utme_score (gain=807.2, split=182)
+    - accounting_grade (gain=492.2, split=109)
+    - commerce_grade (gain=428.8, split=89)
+
+## Group: Medical & Health Sciences
+- Sample 5 | Course: `Medicine and Surgery` | Eligible: `False` | Prob: `0.05575763876099287`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Biology (gain=4361.3, split=7)
+    - utme_has_Physics (gain=2458.3, split=7)
+    - utme_score (gain=334.4, split=19)
+    - biology_grade (gain=249.7, split=17)
+    - mathematics_grade (gain=205.4, split=16)
+- Sample 20 | Course: `Medicine and Surgery` | Eligible: `False` | Prob: `0.05575763876099287`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Biology (gain=4361.3, split=7)
+    - utme_has_Physics (gain=2458.3, split=7)
+    - utme_score (gain=334.4, split=19)
+    - biology_grade (gain=249.7, split=17)
+    - mathematics_grade (gain=205.4, split=16)
+- Sample 70 | Course: `Medicine and Surgery` | Eligible: `False` | Prob: `0.05575763876099287`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Biology (gain=4361.3, split=7)
+    - utme_has_Physics (gain=2458.3, split=7)
+    - utme_score (gain=334.4, split=19)
+    - biology_grade (gain=249.7, split=17)
+    - mathematics_grade (gain=205.4, split=16)
+
+## Group: Arts & Humanities
+- Sample 6 | Course: `Mass Communication` | Eligible: `False` | Prob: `0.058526170502647`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Economics (gain=4358.7, split=1)
+    - utme_has_Literature (gain=3641.3, split=1)
+    - utme_score (gain=0.0, split=1)
+    - aggregate_olevel_score (gain=0.0, split=1)
+    - catchment_bonus (gain=0.0, split=0)
+- Sample 26 | Course: `Mass Communication` | Eligible: `False` | Prob: `0.058526170502647`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Economics (gain=4358.7, split=1)
+    - utme_has_Literature (gain=3641.3, split=1)
+    - utme_score (gain=0.0, split=1)
+    - aggregate_olevel_score (gain=0.0, split=1)
+    - catchment_bonus (gain=0.0, split=0)
+- Sample 33 | Course: `Mass Communication` | Eligible: `False` | Prob: `0.058526170502647`
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Economics (gain=4358.7, split=1)
+    - utme_has_Literature (gain=3641.3, split=1)
+    - utme_score (gain=0.0, split=1)
+    - aggregate_olevel_score (gain=0.0, split=1)
+    - catchment_bonus (gain=0.0, split=0)
+
+## Group: Law
+- Sample 9 | Course: `Law` | Eligible: `False` | Prob: `0.05989040366528339`
+  - Rule: Missing UTME subjects: ['Use Of English']
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Economics (gain=4240.3, split=1)
+    - utme_has_Literature (gain=3759.7, split=1)
+    - utme_score (gain=0.0, split=5)
+    - aggregate_olevel_score (gain=0.0, split=0)
+    - catchment_bonus (gain=0.0, split=0)
+- Sample 63 | Course: `Law` | Eligible: `False` | Prob: `0.05989040366528339`
+  - Rule: Missing UTME subjects: ['Use Of English']
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Economics (gain=4240.3, split=1)
+    - utme_has_Literature (gain=3759.7, split=1)
+    - utme_score (gain=0.0, split=5)
+    - aggregate_olevel_score (gain=0.0, split=0)
+    - catchment_bonus (gain=0.0, split=0)
+- Sample 82 | Course: `Law` | Eligible: `False` | Prob: `0.05989040366528339`
+  - Rule: Missing UTME subjects: ['Use Of English']
+  - Rule: English credit requirement not met
+  - Rule: Mathematics credit requirement not met
+  - Rule: Only 0 O'Level credits found (minimum 5)
+  - Top features:
+    - utme_has_Economics (gain=4240.3, split=1)
+    - utme_has_Literature (gain=3759.7, split=1)
+    - utme_score (gain=0.0, split=5)
+    - aggregate_olevel_score (gain=0.0, split=0)
+    - catchment_bonus (gain=0.0, split=0)
