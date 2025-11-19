@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data / generated artifacts
+training/raw_responses/
+training/shap_html*/
+training/shap_*.png
+training/shap_html*/
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
